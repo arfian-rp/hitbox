@@ -1,0 +1,5 @@
+# Hitbox
+
+### THIS CODE WRITTEN BY ARFIAN RAFI PRADANA for P4 assistant assignment.
+
+### THE EXPLANATION ABOUT ALGORITHM IS CONTAIN IN alg.pdf file.
